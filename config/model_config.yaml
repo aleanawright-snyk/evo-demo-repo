@@ -1,0 +1,24 @@
+models:
+  - name: claude-3-5-sonnet-20241022
+    provider: anthropic
+    type: foundation
+    license: proprietary
+    docs: https://docs.claude.com/en/docs/about-claude/models
+
+  - name: gpt-4o
+    provider: openai
+    type: foundation
+    license: proprietary
+    docs: https://platform.openai.com/docs/models
+
+  - name: meta-llama/Meta-Llama-3-8B-Instruct
+    provider: huggingface
+    type: open-source
+    license: llama3
+    docs: https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
+
+  - name: sentence-transformers/all-MiniLM-L6-v2
+    provider: huggingface
+    type: open-source
+    license: apache-2.0
+    role: embedding-model

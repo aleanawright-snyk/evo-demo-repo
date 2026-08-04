@@ -1,0 +1,11 @@
+[agent]
+name = "research-agent"
+framework = "langgraph"
+default_model = "claude-3-5-sonnet-20241022"
+
+[agent.tools]
+enabled = ["web_search", "document_retriever"]
+
+[agent.memory]
+type = "buffer"
+max_turns = 20

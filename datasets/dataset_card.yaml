@@ -1,0 +1,9 @@
+dataset_name: squad
+source: huggingface_hub
+license: cc-by-sa-4.0
+description: >
+  Stanford Question Answering Dataset, used here for evaluating the
+  research agent's retrieval-augmented generation quality.
+splits:
+  - train
+  - validation

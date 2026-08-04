@@ -1,0 +1,31 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "web_search",
+      "description": "Search the web for a query and return summarized results.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Search query" }
+        },
+        "required": ["query"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "retrieve_documents",
+      "description": "Retrieve relevant internal documents for a given topic.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "topic": { "type": "string" },
+          "top_k": { "type": "integer", "default": 5 }
+        },
+        "required": ["topic"]
+      }
+    }
+  }
+]

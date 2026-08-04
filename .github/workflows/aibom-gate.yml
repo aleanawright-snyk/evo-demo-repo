@@ -1,0 +1,19 @@
+name: Evo AI-BOM Gate
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  aibom-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Snyk CLI
+        uses: snyk/actions/setup@master
+
+      - name: Run AI-BOM gate
+        run: snyk aibom test
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
